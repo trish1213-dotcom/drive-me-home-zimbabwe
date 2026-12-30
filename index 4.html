@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drive Me Home Zimbabwe | A driver takes you and your car home</title>
+<meta name="description" content="A checked driver takes you and your own car home after a night out in Harare. Book on WhatsApp, pay by EcoCash or cash.">
+<style>
+  :root{--o:#EA580C;--o2:#F97316;--tint:#FFF3E6;--line:#FED7AA;--ink:#1F2937;--muted:#4B5563}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;line-height:1.55}
+  a{color:var(--o)}
+  .wrap{max-width:1000px;margin:0 auto;padding:0 18px}
+  header{position:sticky;top:0;background:#fff;border-bottom:2px solid var(--line);z-index:20}
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;flex-wrap:wrap}
+  .logo{font-weight:bold;font-size:18px;color:var(--o);text-decoration:none}
+  nav{display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:14px}
+  nav a{text-decoration:none;color:var(--ink)}
+  .lang button{border:1px solid var(--o);background:#fff;color:var(--o);padding:5px 10px;border-radius:14px;cursor:pointer;font-size:13px}
+  .lang button.on{background:var(--o);color:#fff}
+  .pilot{background:var(--tint);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:14px 0;font-size:14px}
+  .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:20px;align-items:center;padding:24px 0 10px}
+  .hero h1{font-size:clamp(28px,5.5vw,46px);line-height:1.12;margin:0 0 12px}
+  .hero h1 span{color:var(--o)}
+  .hero p.lead{font-size:18px;color:var(--muted);margin:0 0 18px}
+  .btn{display:inline-block;background:var(--o);color:#fff;border:0;border-radius:10px;padding:14px 22px;font-size:17px;font-weight:bold;text-decoration:none;cursor:pointer;font-family:inherit}
+  .btn.alt{background:#fff;color:var(--o);border:2px solid var(--o)}
+  .btn.sm{padding:10px 16px;font-size:15px}
+  .badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+  .badge{border:1px solid var(--line);background:var(--tint);border-radius:20px;padding:6px 12px;font-size:13px;font-weight:bold}
+  .art{width:100%;height:auto}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:18px 0}
+  .stat{border:2px solid var(--line);border-radius:14px;padding:14px;background:#fff}
+  .stat b{display:block;font-size:34px;color:var(--o);line-height:1.1}
+  .stat span{font-size:14px}
+  .stat i{display:block;font-size:11px;color:var(--muted);margin-top:4px}
+  section{padding:30px 0}
+  h2{font-size:28px;margin:0 0 6px}
+  .sub{color:var(--muted);margin:0 0 16px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+  .card{border:2px solid var(--line);border-radius:14px;padding:16px;background:#fff}
+  .card h3{margin:8px 0 6px;color:var(--o);font-size:18px}
+  .card p{margin:0}
+  .num{display:inline-flex;width:36px;height:36px;border-radius:50%;background:var(--o);color:#fff;align-items:center;justify-content:center;font-weight:bold}
+  .tick{display:inline-flex;width:28px;height:28px;border-radius:8px;background:var(--tint);color:var(--o);align-items:center;justify-content:center;font-weight:bold;border:1px solid var(--line)}
+  .scroll{overflow-x:auto}
+  table{border-collapse:collapse;width:100%;min-width:620px;font-size:14px}
+  th{background:var(--o);color:#fff;text-align:left;padding:10px;font-size:14px}
+  td{border:1px solid var(--line);padding:10px;vertical-align:top}
+  td.us{background:var(--tint);font-weight:bold}
+  .chart{margin:10px 0}
+  .brow{display:flex;align-items:center;gap:10px;margin:8px 0;font-size:14px}
+  .brow .l{width:64px;font-weight:bold}
+  .brow .t{flex:1;background:#fff;border:1px solid var(--line);border-radius:6px;height:22px}
+  .brow .f{height:100%;background:var(--o);border-radius:5px}
+  .brow .v{width:44px;text-align:right}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  form{border:2px solid var(--o);border-radius:14px;padding:18px;background:#fff}
+  .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+  label{display:block;font-weight:bold;font-size:14px;margin:10px 0 4px}
+  input,select,textarea{width:100%;padding:11px;border:1px solid #9CA3AF;border-radius:8px;font-size:16px;font-family:inherit;background:#fff;color:var(--ink)}
+  input:focus,select:focus,textarea:focus{outline:3px solid var(--line);border-color:var(--o)}
+  .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+  #msg{margin-top:12px;font-size:14px}
+  #preview{white-space:pre-wrap;background:var(--tint);border:1px solid var(--line);border-radius:8px;padding:10px;margin-top:10px;font-size:14px;display:none}
+  ul.list{padding-left:20px;margin:8px 0}
+  details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:10px}
+  summary{font-weight:bold;cursor:pointer}
+  .small{font-size:13px;color:var(--muted)}
+  .float{position:fixed;right:14px;bottom:14px;z-index:30;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+  footer{border-top:2px solid var(--line);margin-top:24px;padding:20px 0 70px;font-size:13px;color:var(--muted)}
+  @media(max-width:760px){.hero{grid-template-columns:1fr}.two{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top">Drive Me Home Zimbabwe</a>
+    <nav>
+      <a href="#how" data-i18n="nav_how">How it works</a>
+      <a href="#price" data-i18n="nav_price">Price</a>
+      <a href="#book" data-i18n="nav_book">Book</a>
+      <a href="#venues" data-i18n="nav_venues">For venues</a>
+      <a href="#drivers" data-i18n="nav_drivers">Drive with us</a>
+      <span class="lang" aria-label="Language">
+        <button type="button" id="l-en" class="on" onclick="setLang('en')">English</button>
+        <button type="button" id="l-sn" onclick="setLang('sn')">Shona</button>
+      </span>
+    </nav>
+  </div>
+</header>
+
+<main id="top" class="wrap">
+
+  <div class="pilot" data-i18n="pilot">Pilot prototype for a university project. Booking sends a request by WhatsApp. A ride is only confirmed when we reply.</div>
+
+  <div class="hero">
+    <div>
+      <h1 data-i18n="hero_title">Drink. Relax. We drive you and your car home.</h1>
+      <p class="lead" data-i18n="hero_sub">A checked, trained driver meets you where you are and drives you home in your own car. Book on WhatsApp.</p>
+      <a class="btn" href="#book" data-i18n="btn_book">Book a driver</a>
+      <a class="btn alt" href="#how" data-i18n="btn_how">See how it works</a>
+      <div class="badges">
+        <span class="badge" data-i18n="b1">Your car comes home too</span>
+        <span class="badge" data-i18n="b2">Checked drivers</span>
+        <span class="badge" data-i18n="b3">Fixed price</span>
+        <span class="badge" data-i18n="b4">WhatsApp and EcoCash</span>
+      </div>
+    </div>
+    <svg class="art" viewBox="0 0 400 300" role="img" aria-label="Illustration of a car driving home on a road at night">
+      <rect x="0" y="0" width="400" height="300" fill="#FFFFFF"/>
+      <circle cx="310" cy="70" r="46" fill="#FED7AA"/>
+      <circle cx="310" cy="70" r="30" fill="#F97316"/>
+      <circle cx="60" cy="50" r="3" fill="#F97316"/><circle cx="120" cy="90" r="2" fill="#F97316"/><circle cx="200" cy="40" r="2.5" fill="#F97316"/><circle cx="250" cy="120" r="2" fill="#F97316"/><circle cx="30" cy="130" r="2" fill="#F97316"/>
+      <path d="M0 215 L400 215 L400 300 L0 300 Z" fill="#FFF3E6"/>
+      <path d="M0 215 L400 215" stroke="#FED7AA" stroke-width="4"/>
+      <path d="M20 262 L80 262 M120 262 L180 262 M220 262 L280 262 M320 262 L380 262" stroke="#F97316" stroke-width="5" stroke-linecap="round"/>
+      <g transform="translate(95,150)">
+        <path d="M10 60 L10 40 Q10 30 22 28 L50 24 Q62 4 90 4 L128 4 Q150 4 160 26 L178 30 Q192 34 192 48 L192 60 Z" fill="#EA580C"/>
+        <path d="M62 24 Q70 10 90 10 L108 10 L108 26 Z" fill="#FFFFFF"/>
+        <path d="M114 10 L128 10 Q142 10 150 26 L114 26 Z" fill="#FFFFFF"/>
+        <circle cx="50" cy="62" r="17" fill="#1F2937"/><circle cx="50" cy="62" r="7" fill="#FFFFFF"/>
+        <circle cx="150" cy="62" r="17" fill="#1F2937"/><circle cx="150" cy="62" r="7" fill="#FFFFFF"/>
+        <path d="M192 44 L228 36 L228 52 Z" fill="#FFE8D1"/>
+      </g>
+      <g transform="translate(300,150)">
+        <path d="M0 30 L30 4 L60 30 L60 70 L0 70 Z" fill="#FFFFFF" stroke="#EA580C" stroke-width="4"/>
+        <rect x="24" y="44" width="14" height="26" fill="#F97316"/>
+      </g>
+    </svg>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><b>694</b><span data-i18n="st1">road deaths reported in Zimbabwe in Q4 2025</span><i>ZIMSTAT</i></div>
+    <div class="stat"><b>47.4%</b><span data-i18n="st2">of Zimbabwean drinkers had a heavy session in the past 30 days (2020)</span><i>WHO via Our World in Data</i></div>
+    <div class="stat"><b>No</b><span data-i18n="st3">random breath testing on Zimbabwe's roads</span><i>WHO Global Status Report 2023</i></div>
+    <div class="stat"><b>13 / 15</b><span data-i18n="st4">Harare drivers in our pilot survey go out drinking</span><i>Pilot phone survey, small sample</i></div>
+  </div>
+
+  <section id="how">
+    <h2 data-i18n="how_title">How it works</h2>
+    <p class="sub" data-i18n="how_sub">Three steps from the bar to your own front door.</p>
+    <div class="grid">
+      <div class="card"><span class="num">1</span><h3 data-i18n="s1_t">Book</h3><p data-i18n="s1_d">Fill in the form below. It opens WhatsApp with your details. We reply with the price and a pickup time.</p></div>
+      <div class="card"><span class="num">2</span><h3 data-i18n="s2_t">Driver arrives</h3><p data-i18n="s2_d">A checked driver meets you and checks the car with you, with photos of the car before you set off.</p></div>
+      <div class="card"><span class="num">3</span><h3 data-i18n="s3_t">Home safe</h3><p data-i18n="s3_d">We drive you and your car home. Share your trip with a friend. Pay by EcoCash or cash.</p></div>
+    </div>
+  </section>
+
+  <section id="different">
+    <h2 data-i18n="diff_title">Not a taxi. Not a chauffeur.</h2>
+    <p class="sub" data-i18n="diff_sub">The only option here that brings your own car home after drinking.</p>
+    <div class="scroll"><table>
+      <tr><th></th><th>Drive Me Home</th><th>Ride apps (e.g. inDrive)</th><th>Chauffeur hire</th><th>Driving yourself</th></tr>
+      <tr><td>Your car comes home</td><td class="us">Yes</td><td>No, it stays behind</td><td>No, their car</td><td>Yes, but you are driving</td></tr>
+      <tr><td>Built for after drinking</td><td class="us">Yes</td><td>No</td><td>No, mostly business trips</td><td>No, and it is dangerous</td></tr>
+      <tr><td>Price for about 8 km</td><td class="us">From about US$15 (pilot)</td><td>Negotiated in the app</td><td>Quote, executive rates</td><td>Fuel only</td></tr>
+      <tr><td>Taxi tariff for comparison</td><td class="us">-</td><td colspan="3">About US$17 for 8 km (US$5 base + US$1.50 per km, GoByTaxi estimate)</td></tr>
+      <tr><td>How to book</td><td class="us">WhatsApp</td><td>App</td><td>Phone or website</td><td>-</td></tr>
+    </table></div>
+    <p class="small">Sources: GoByTaxi Harare (web estimate), student web searches, December 2026.</p>
+  </section>
+
+  <section id="price">
+    <h2 data-i18n="price_title">Pilot price</h2>
+    <div class="two">
+      <div class="card">
+        <p style="font-size:24px;font-weight:bold;margin:0" data-i18n="price_main">From about US$15 for a trip of around 8 km</p>
+        <p data-i18n="price_text">We confirm the exact price on WhatsApp before the trip. A holiday-season rate may apply.</p>
+        <ul class="list"><li data-i18n="p1">One fixed price, agreed before you go</li><li data-i18n="p2">Pay by EcoCash or cash</li><li data-i18n="p3">Venue and company packages available</li></ul>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:0" data-i18n="chart_title">Drinkers who said they would use it at each price</h3>
+        <div class="chart">
+          <div class="brow"><span class="l">US$10</span><span class="t"><span class="f" style="display:block;width:100%"></span></span><span class="v">100%</span></div>
+          <div class="brow"><span class="l">US$15</span><span class="t"><span class="f" style="display:block;width:77%"></span></span><span class="v">77%</span></div>
+          <div class="brow"><span class="l">US$20</span><span class="t"><span class="f" style="display:block;width:38%"></span></span><span class="v">38%</span></div>
+          <div class="brow"><span class="l">US$25</span><span class="t"><span class="f" style="display:block;width:8%"></span></span><span class="v">8%</span></div>
+        </div>
+        <p class="small">Pilot phone survey, 13 drinkers in Harare, December 2026. Small convenience sample, not representative.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="book">
+    <h2 data-i18n="book_title">Book a driver</h2>
+    <p class="sub" data-i18n="book_sub">Takes one minute. We reply on WhatsApp to confirm.</p>
+    <form id="bookform" novalidate>
+      <div class="row">
+        <div><label for="name" data-i18n="f_name">Your name</label><input id="name" required autocomplete="name"></div>
+        <div><label for="phone" data-i18n="f_phone">Your phone number</label><input id="phone" required inputmode="tel" autocomplete="tel" placeholder="+263 ..."></div>
+      </div>
+      <div class="row">
+        <div><label for="pickup" data-i18n="f_pickup">Pickup place</label><input id="pickup" required placeholder="e.g. bar, venue or street"></div>
+        <div><label for="dest" data-i18n="f_dest">Where to (your home area)</label><input id="dest" required placeholder="e.g. Avondale"></div>
+      </div>
+      <div class="row">
+        <div><label for="date" data-i18n="f_date">Date</label><input id="date" type="date" required></div>
+        <div><label for="time" data-i18n="f_time">Time</label><input id="time" type="time" required></div>
+      </div>
+      <div class="row">
+        <div><label for="car" data-i18n="f_car">Car (make, colour, plate)</label><input id="car" placeholder="e.g. white Toyota Fit, AEF 1234"></div>
+        <div><label for="people" data-i18n="f_people">People in the car</label>
+          <select id="people"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></div>
+        <div><label for="pay" data-i18n="f_pay">How will you pay?</label>
+          <select id="pay"><option>EcoCash</option><option>Cash</option><option>Card</option></select></div>
+      </div>
+      <label for="notes" data-i18n="f_notes">Notes (optional)</label>
+      <textarea id="notes" rows="3" placeholder="Gate code, parking spot, anything we should know"></textarea>
+      <div class="actions">
+        <button class="btn" type="submit" data-i18n="f_send">Send on WhatsApp</button>
+        <button class="btn alt" type="button" id="copybtn" data-i18n="f_copy">Copy message instead</button>
+      </div>
+      <div id="msg" role="status"></div>
+      <div id="preview"></div>
+      <p class="small" data-i18n="f_privacy">Your details are only sent in a WhatsApp message to us. This page does not store them.</p>
+    </form>
+  </section>
+
+  <section id="safety">
+    <h2 data-i18n="safety_title">Safety first</h2>
+    <p class="sub" data-i18n="safety_sub">Handing over your keys needs trust. This is how the pilot aims to earn it.</p>
+    <div class="grid">
+      <div class="card"><span class="tick">1</span><h3 data-i18n="sf1_t">Checked drivers</h3><p data-i18n="sf1_d">Licence, identity and reference checks before any driver works with us.</p></div>
+      <div class="card"><span class="tick">2</span><h3 data-i18n="sf2_t">Car check at pickup</h3><p data-i18n="sf2_d">We photograph the car with you before the trip, so any damage is clear.</p></div>
+      <div class="card"><span class="tick">3</span><h3 data-i18n="sf3_t">Trip sharing</h3><p data-i18n="sf3_d">Share your live location with a friend on WhatsApp during the trip.</p></div>
+      <div class="card"><span class="tick">4</span><h3 data-i18n="sf4_t">Cover and fixed price</h3><p data-i18n="sf4_d">Insurance cover for the car and the trip, and a price agreed before you go.</p></div>
+      <div class="card"><span class="tick">5</span><h3 data-i18n="sf5_t">Zero alcohol drivers</h3><p data-i18n="sf5_d">Our drivers never drink on duty. Any breach ends their work with us.</p></div>
+      <div class="card"><span class="tick">6</span><h3 data-i18n="sf6_t">Help on WhatsApp</h3><p data-i18n="sf6_d">Message us at any time during the trip if something is wrong.</p></div>
+    </div>
+    <p class="small" data-i18n="sf_note">These are the standards the pilot aims to put in place. Insurance and checks are being confirmed. Ask us when you book.</p>
+  </section>
+
+  <section id="zim">
+    <h2 data-i18n="zim_title">Made for Zimbabwe</h2>
+    <p class="sub" data-i18n="zim_sub">What we adapted from China's daijia model, and why.</p>
+    <div class="scroll"><table>
+      <tr><th>What we adapted</th><th>Why (evidence)</th></tr>
+      <tr><td>Booking on WhatsApp</td><td>9 of 15 pilot respondents prefer WhatsApp</td></tr>
+      <tr><td>Pay by EcoCash or cash, prices in US dollars</td><td>8 of 15 prefer EcoCash; price was the top worry (10 mentions)</td></tr>
+      <tr><td>Fixed price before the trip</td><td>Price worries; taxi and ride-app fares vary</td></tr>
+      <tr><td>Car check at pickup and trip sharing</td><td>Giving keys to a stranger, car damage and trust were each worries for 4 people</td></tr>
+      <tr><td>English and Shona</td><td>Serves customers in the language they use</td></tr>
+      <tr><td>Launch in Harare first</td><td>2,783 people per km2 in Harare against 39 for Zimbabwe (ZIMSTAT 2022 census)</td></tr>
+      <tr><td>Partner venues and insurers</td><td>Bars, venues and insurers reach drinkers where they are</td></tr>
+      <tr><td>Ready for ride-app rules</td><td>Government is writing a framework for e-hailing platforms (September 2026)</td></tr>
+    </table></div>
+  </section>
+
+  <section id="venues">
+    <h2 data-i18n="venues_title">For venues, insurers and companies</h2>
+    <p class="sub" data-i18n="venues_sub">Send your guests and customers home safely.</p>
+    <div class="grid">
+      <div class="card"><h3>Bars and clubs</h3><p>Safer customers and fewer incidents. We pay a commission on each referred ride.</p></div>
+      <div class="card"><h3>Wedding venues</h3><p>Guests get home safely. Package prices for events.</p></div>
+      <div class="card"><h3>Insurers</h3><p>Fewer drink-driving claims. Co-branded rides or a discount for policyholders.</p></div>
+      <div class="card"><h3>Company events</h3><p>Duty of care for staff after the end-of-year party. Corporate invoice.</p></div>
+    </div>
+    <p style="margin-top:14px"><button class="btn" type="button" onclick="openWA('Hello Drive Me Home Zimbabwe, I would like to talk about a partnership for my venue, insurance company or business.')" data-i18n="venues_btn">Partner with us</button></p>
+  </section>
+
+  <section id="drivers">
+    <h2 data-i18n="drivers_title">Drive with us</h2>
+    <p class="sub" data-i18n="drivers_sub">We are recruiting careful, sober drivers for the pilot in Harare.</p>
+    <div class="two">
+      <div class="card"><h3 style="margin-top:0">What we look for</h3><ul class="list"><li>Valid driving licence and national ID</li><li>Clean record and two references</li><li>Calm, patient and good with customers</li><li>A smartphone with WhatsApp</li><li>Never drinks on duty</li></ul></div>
+      <div class="card"><h3 style="margin-top:0">What you get</h3><ul class="list"><li>Paid per trip</li><li>Flexible evening and weekend shifts</li><li>Training on car handling and safety</li></ul><p class="small">Pay rates will be confirmed when the pilot starts.</p></div>
+    </div>
+    <p style="margin-top:14px"><button class="btn alt" type="button" onclick="openWA('Hello Drive Me Home Zimbabwe, I would like to apply as a driver. My name is ___ and I live in ___.')" data-i18n="drivers_btn">Apply on WhatsApp</button></p>
+  </section>
+
+  <section id="faq">
+    <h2 data-i18n="faq_title">Questions</h2>
+    <details><summary data-i18n="q1">Do you drive my car?</summary><p data-i18n="a1">Yes. The driver takes you and your own car home, so your car does not stay at the bar overnight.</p></details>
+    <details><summary data-i18n="q2">How do I pay?</summary><p data-i18n="a2">By EcoCash or cash. We confirm the price on WhatsApp before the trip.</p></details>
+    <details><summary data-i18n="q3">Where do you work?</summary><p data-i18n="a3">The pilot starts in Harare, then Bulawayo and Victoria Falls.</p></details>
+    <details><summary>What if my car is damaged?</summary><p>We photograph the car with you before and after the trip. Insurance cover for the pilot is being confirmed, so ask us when you book.</p></details>
+    <details><summary>Can I book ahead?</summary><p>Yes. Choose the date and time in the form, and we confirm on WhatsApp.</p></details>
+    <details><summary>Do your drivers drink?</summary><p>No. Drivers must be fully sober on duty.</p></details>
+    <details><summary>Is this a real business yet?</summary><p>Not yet. It is a student pilot project for International Marketing Strategy at Shenzhen University.</p></details>
+  </section>
+
+</main>
+
+<a class="btn float" href="#book" data-i18n="btn_book">Book a driver</a>
+
+<footer>
+  <div class="wrap">
+    <p>Drive Me Home Zimbabwe is a student project for International Marketing Strategy, Shenzhen University. It is a prototype, not yet an operating business.</p>
+    <p>Sources: ZIMSTAT Transport Statistics Report Q4 2025 and 2022 Census; WHO Global Status Report on Road Safety 2023; WHO Global Health Observatory via Our World in Data (2020); GoByTaxi Harare; New Zimbabwe via allAfrica (9 September 2026); pilot phone survey of 15 Harare contacts, December 2026 (small convenience sample).</p>
+  </div>
+</footer>
+
+<script>
+  // 1. PUT YOUR WHATSAPP NUMBER HERE: country code and number, digits only, no + or spaces. Example: 263771234567
+  var WHATSAPP_NUMBER = "263XXXXXXXXX";
+
+  var T = {
+    en:{nav_how:"How it works",nav_price:"Price",nav_book:"Book",nav_venues:"For venues",nav_drivers:"Drive with us",
+      pilot:"Pilot prototype for a university project. Booking sends a request by WhatsApp. A ride is only confirmed when we reply.",
+      hero_title:"Drink. Relax. We drive you and your car home.",
+      hero_sub:"A checked, trained driver meets you where you are and drives you home in your own car. Book on WhatsApp.",
+      btn_book:"Book a driver",btn_how:"See how it works",b1:"Your car comes home too",b2:"Checked drivers",b3:"Fixed price",b4:"WhatsApp and EcoCash",
+      st1:"road deaths reported in Zimbabwe in Q4 2025",st2:"of Zimbabwean drinkers had a heavy session in the past 30 days (2020)",
+      st3:"random breath testing on Zimbabwe's roads",st4:"Harare drivers in our pilot survey go out drinking",
+      how_title:"How it works",how_sub:"Three steps from the bar to your own front door.",
+      s1_t:"Book",s1_d:"Fill in the form below. It opens WhatsApp with your details. We reply with the price and a pickup time.",
+      s2_t:"Driver arrives",s2_d:"A checked driver meets you and checks the car with you, with photos of the car before you set off.",
+      s3_t:"Home safe",s3_d:"We drive you and your car home. Share your trip with a friend. Pay by EcoCash or cash.",
+      diff_title:"Not a taxi. Not a chauffeur.",diff_sub:"The only option here that brings your own car home after drinking.",
+      price_title:"Pilot price",price_main:"From about US$15 for a trip of around 8 km",
+      price_text:"We confirm the exact price on WhatsApp before the trip. A holiday-season rate may apply.",
+      p1:"One fixed price, agreed before you go",p2:"Pay by EcoCash or cash",p3:"Venue and company packages available",
+      chart_title:"Drinkers who said they would use it at each price",
+      book_title:"Book a driver",book_sub:"Takes one minute. We reply on WhatsApp to confirm.",
+      f_name:"Your name",f_phone:"Your phone number",f_pickup:"Pickup place",f_dest:"Where to (your home area)",
+      f_date:"Date",f_time:"Time",f_car:"Car (make, colour, plate)",f_people:"People in the car",f_pay:"How will you pay?",f_notes:"Notes (optional)",
+      f_send:"Send on WhatsApp",f_copy:"Copy message instead",
+      f_privacy:"Your details are only sent in a WhatsApp message to us. This page does not store them.",
+      safety_title:"Safety first",safety_sub:"Handing over your keys needs trust. This is how the pilot aims to earn it.",
+      sf1_t:"Checked drivers",sf1_d:"Licence, identity and reference checks before any driver works with us.",
+      sf2_t:"Car check at pickup",sf2_d:"We photograph the car with you before the trip, so any damage is clear.",
+      sf3_t:"Trip sharing",sf3_d:"Share your live location with a friend on WhatsApp during the trip.",
+      sf4_t:"Cover and fixed price",sf4_d:"Insurance cover for the car and the trip, and a price agreed before you go.",
+      sf5_t:"Zero alcohol drivers",sf5_d:"Our drivers never drink on duty. Any breach ends their work with us.",
+      sf6_t:"Help on WhatsApp",sf6_d:"Message us at any time during the trip if something is wrong.",
+      sf_note:"These are the standards the pilot aims to put in place. Insurance and checks are being confirmed. Ask us when you book.",
+      zim_title:"Made for Zimbabwe",zim_sub:"What we adapted from China's daijia model, and why.",
+      venues_title:"For venues, insurers and companies",venues_sub:"Send your guests and customers home safely.",venues_btn:"Partner with us",
+      drivers_title:"Drive with us",drivers_sub:"We are recruiting careful, sober drivers for the pilot in Harare.",drivers_btn:"Apply on WhatsApp",
+      faq_title:"Questions",q1:"Do you drive my car?",a1:"Yes. The driver takes you and your own car home, so your car does not stay at the bar overnight.",
+      q2:"How do I pay?",a2:"By EcoCash or cash. We confirm the price on WhatsApp before the trip.",
+      q3:"Where do you work?",a3:"The pilot starts in Harare, then Bulawayo and Victoria Falls.",
+      ok:"WhatsApp is opening. Your request is not confirmed until we reply.",need:"Please fill in all the required boxes.",
+      nonum:"Add your WhatsApp number in the page code first (see WHATSAPP_NUMBER).",copied:"Message copied. Paste it into WhatsApp.",copyfail:"Could not copy. Select the message below and copy it."},
+    // Shona text: have a Shona speaker check it before you publish. Parts not translated stay in English.
+    sn:{nav_how:"Zvinoitwa sei",nav_price:"Mutengo",nav_book:"Bhuka",nav_venues:"Kumabhawa",nav_drivers:"Tyaira nesu",
+      pilot:"Uku ndiko kuyedza kwechikoro. Kubhuka kunotumira chikumbiro paWhatsApp. Rwendo runosimbiswa kana tapindura.",
+      hero_title:"Nwa. Zorora. Tinokutyaira iwe nemotokari yako kumba.",
+      hero_sub:"Mutyairi akatarwa uye akadzidziswa anosangana newe pauri otyaira iwe nemotokari yako kumba. Bhuka paWhatsApp.",
+      btn_book:"Bhuka mutyairi",btn_how:"Tarisa zvinoitwa",b1:"Motokari yako inoenda kumba futi",b2:"Vatyairi vakatarwa",b3:"Mutengo wakagadziriswa",b4:"WhatsApp neEcoCash",
+      how_title:"Zvinoitwa sei",how_sub:"Matanho matatu kubva pabha kusvika kumba kwako.",
+      s1_t:"Bhuka",s1_d:"Zadza fomu iri pazasi. Inovhura WhatsApp nemashoko ako. Tinopindura nemutengo nenguva.",
+      s2_t:"Mutyairi anosvika",s2_d:"Mutyairi akatarwa anosangana newe oongorora motokari newe, otora mifananidzo musatiwaenda.",
+      s3_t:"Wasvika kumba wakachengeteka",s3_d:"Tinokutyaira iwe nemotokari yako kumba. Govera shamwari rwendo. Bhadhara neEcoCash kana kesh.",
+      price_title:"Mutengo wekutanga",price_main:"Kubva paUS$15 parwendo rwemakiromita anenge masere",
+      price_text:"Tinokuudza mutengo chaiwo paWhatsApp tisati taenda. Pangava nemutengo wakasiyana panguva yeKisimusi.",
+      book_title:"Bhuka mutyairi",book_sub:"Inotora maminitsi mashomanana. Tinopindura paWhatsApp.",
+      f_name:"Zita rako",f_phone:"Nhamba yefoni",f_pickup:"Pekutora",f_dest:"Kunoenda (kumba kwako)",
+      f_date:"Zuva",f_time:"Nguva",f_car:"Motokari (rudzi, ruvara, nhamba)",f_people:"Vanhu vari mumotokari",f_pay:"Uchabhadhara sei?",f_notes:"Zvimwe (hazvidiwi)",
+      f_send:"Tumira paWhatsApp",f_copy:"Kopa meseji",
+      f_privacy:"Mashoko ako anotumirwa chete mumeseji yeWhatsApp kwatiri. Peji rino harichachengeti.",
+      safety_title:"Kuchengetedzeka kutanga",
+      sf1_t:"Vatyairi vakatarwa",sf1_d:"Tinoongorora rezinesi neID tisati tashanda nemutyairi.",
+      sf3_t:"Kugovana rwendo",sf3_d:"Govera shamwari nzvimbo yauri paWhatsApp panguva yerwendo.",
+      sf4_t:"Inishuwarenzi nemutengo wakagadziriswa",sf4_d:"Inishuwarenzi yemotokari nerwendo, nemutengo wabvumiranwa usati waenda.",
+      faq_title:"Mibvunzo",q1:"Munotyaira motokari yangu here?",a1:"Hongu. Mutyairi anokutyaira iwe nemotokari yako kumba, saka motokari haisare pabha husiku.",
+      q2:"Ndinobhadhara sei?",a2:"NeEcoCash kana kesh. Tinosimbisa mutengo paWhatsApp tisati taenda.",
+      q3:"Munoshanda kupi?",a3:"Kuyedza kunotanga muHarare, ozoenda kuBulawayo neVictoria Falls.",
+      ok:"WhatsApp iri kuvhura. Chikumbiro chako hachisati chasimbiswa kusvika tapindura.",need:"Ndapota zadza mabhokisi ose anodiwa.",
+      nonum:"Isa nhamba yako yeWhatsApp mukodhi yepeji kutanga (tarisa WHATSAPP_NUMBER).",copied:"Meseji yakakopwa. Iise muWhatsApp.",copyfail:"Hazvina kukopwa. Sarudza meseji iri pazasi uikope."}
+  };
+  var lang="en";
+  function setLang(l){
+    lang=l; document.documentElement.lang = l==="sn" ? "sn" : "en";
+    document.querySelectorAll("[data-i18n]").forEach(function(el){
+      var k=el.getAttribute("data-i18n"); var v=T[l][k]||T.en[k]; if(v) el.textContent=v;
+    });
+    document.getElementById("l-en").className = l==="en" ? "on" : "";
+    document.getElementById("l-sn").className = l==="sn" ? "on" : "";
+    document.getElementById("msg").textContent="";
+  }
+  function numOk(){ return /^\d{8,15}$/.test(WHATSAPP_NUMBER); }
+  function openWA(text){
+    if(!numOk()){ document.getElementById("msg").textContent=T[lang].nonum; location.hash="book"; return; }
+    window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(text),"_blank");
+  }
+  var d=new Date(); var iso=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+  document.getElementById("date").min=iso;
+
+  function buildMessage(){
+    var v=function(id){return document.getElementById(id).value.trim();};
+    return "Hello Drive Me Home Zimbabwe, I would like to book a drive home.\n"+
+      "Name: "+v("name")+"\nPhone: "+v("phone")+"\nPickup: "+v("pickup")+"\nGoing to: "+v("dest")+
+      "\nDate: "+v("date")+"  Time: "+v("time")+
+      (v("car") ? "\nCar: "+v("car") : "")+
+      "\nPeople: "+v("people")+"\nPayment: "+v("pay")+(v("notes") ? "\nNotes: "+v("notes") : "");
+  }
+  function valid(){
+    var ok=true;
+    ["name","phone","pickup","dest","date","time"].forEach(function(id){
+      var el=document.getElementById(id);
+      if(!el.value.trim()){ el.style.borderColor="#DC2626"; ok=false; } else { el.style.borderColor=""; }
+    });
+    return ok;
+  }
+  function show(t){ document.getElementById("msg").textContent=t; }
+  document.getElementById("bookform").addEventListener("submit",function(e){
+    e.preventDefault();
+    if(!valid()){ show(T[lang].need); return; }
+    var text=buildMessage(), pv=document.getElementById("preview");
+    pv.style.display="block"; pv.textContent=text;
+    if(!numOk()){ show(T[lang].nonum); return; }
+    show(T[lang].ok); openWA(text);
+  });
+  document.getElementById("copybtn").addEventListener("click",function(){
+    if(!valid()){ show(T[lang].need); return; }
+    var text=buildMessage(), pv=document.getElementById("preview");
+    pv.style.display="block"; pv.textContent=text;
+    try{ navigator.clipboard.writeText(text).then(function(){ show(T[lang].copied); },function(){ show(T[lang].copyfail); }); }
+    catch(err){ show(T[lang].copyfail); }
+  });
+</script>
+</body>
+</html>
